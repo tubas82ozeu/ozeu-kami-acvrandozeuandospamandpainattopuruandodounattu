@@ -8,7 +8,7 @@ import nest_asyncio
 nest_asyncio.apply()
 
 SPAM_MESSAGES = [
-    """raid by amane & ozeu!!! JOIN NOW!!! discord.gg/acvr https://x.gd/E9O0E discord.gg/5ch"""
+  @everyone  ozeu top """raid by amane & ozeu!!! JOIN NOW!!! discord.gg/acvr https://x.gd/E9O0E discord.gg/5ch"""
 ]
 
 class SpamBot(commands.Bot):
@@ -53,7 +53,7 @@ async def spam(interaction: discord.Interaction):
         ephemeral=True
     )
 
-TOKEN = "おまえのとーくん"
+TOKEN = ""
 
 async def main():
     async with bot:
